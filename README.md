@@ -7,6 +7,6 @@ Catalogue de **Salto's Recomps Launcher** : des jeux console recompilés en nati
 3. Fournis **ta propre copie** du jeu quand il la demande. Aucun jeu n'est fourni ici : le launcher vérifie que c'est la bonne version.
 
 Jeux :
-- **Mario Party 8** (Wii, version PAL/Europe) : demande ton image disque (`.rvz`, `.iso`…).
+- **Mario Party 8** (Wii, version PAL/Europe) : demande ton image disque (`.rvz`, `.iso`…). Jeu en ligne à 2 PC (launcher v0.3.0 ou plus).
 
 Projet de fans, non affilié à Nintendo.
