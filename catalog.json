@@ -33,13 +33,10 @@
         "maxLocal": 2
       },
       "package": {
-        "url": "https://github.com/saltoback/saltos-recomps/releases/download/mario-party-8-v0.10.2/mario-party-8-0.10.2.zip",
-        "sha256": "49667e310aa777a0f67e71e542289aff4392202f7bc5bdf7ffe657c0dda90352",
-        "size": 72182069
-      },
-      "url": "https://github.com/saltoback/saltos-recomps/releases/download/mario-party-8-v0.10.3/mario-party-8-0.10.3.zip",
-      "sha256": "5ed0942ddf9c9107ef82e3eb2c2737c92403c41a6caaa85682d0173962ec710b",
-      "size": 72185092
+        "url": "https://github.com/saltoback/saltos-recomps/releases/download/mario-party-8-v0.10.3/mario-party-8-0.10.3.zip",
+        "sha256": "5ed0942ddf9c9107ef82e3eb2c2737c92403c41a6caaa85682d0173962ec710b",
+        "size": 72185092
+      }
     }
   ],
   "launcher": {
