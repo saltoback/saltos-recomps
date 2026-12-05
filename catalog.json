@@ -5,8 +5,8 @@
       "id": "mario-party-8",
       "title": "Mario Party 8",
       "console": "Wii",
-      "version": "0.10.0",
-      "description": "Mario Party 8 (PAL) recompilé en natif PC, avec jeu en ligne entre deux PC (Héberger / Rejoindre). Manettes Xbox pour les joueurs 1 à 4, clavier et souris pour le joueur 1. Sur la manette : stick gauche = pointeur, A/B, X = 1, Y = 2, RB = secouer, LB = Wiimote à l'horizontale.",
+      "version": "0.10.1",
+      "description": "Mario Party 8 (PAL) recompilé en natif PC, avec jeu en ligne entre deux PC (Héberger / Rejoindre). Manettes Xbox pour les joueurs 1 à 4, clavier et souris pour le joueur 1. Sur la manette : stick gauche = pointeur, A/B, X = 1, Y = 2, RB = secouer, LB = Wiimote à l'horizontale. Volume : Page↑ / Page↓.",
       "color": "#e8402f",
       "exe": "mp8.exe",
       "args": [],
@@ -33,10 +33,16 @@
         "maxLocal": 2
       },
       "package": {
-        "url": "https://github.com/saltoback/saltos-recomps/releases/download/mario-party-8-v0.10.0/mario-party-8-0.10.0.zip",
-        "sha256": "a4c2f08a51fdb829bb8d2a3d0914b8a06f0c2830a4a82f85d98a8b366db12af1",
-        "size": 72179912
+        "url": "https://github.com/saltoback/saltos-recomps/releases/download/mario-party-8-v0.10.1/mario-party-8-0.10.1.zip",
+        "sha256": "5920fe0d8605af0f69ec3c8b5a59ba8c4905e66afb810ea3e9e91795d91d691b",
+        "size": 72180879
       }
     }
-  ]
+  ],
+  "launcher": {
+    "version": "0.4.0",
+    "url": "https://github.com/saltoback/saltos-recomps/releases/download/launcher-v0.4.0/Saltos-Recomps-Launcher-0.4.0-win.zip",
+    "sha256": "eff129d7527d6eb1409b365ea7b464860b168a874752a2ffd031f003cd45eecc",
+    "size": 153502208
+  }
 }
