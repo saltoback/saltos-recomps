@@ -42,7 +42,7 @@
   "launcher": {
     "version": "0.4.0",
     "url": "https://github.com/saltoback/saltos-recomps/releases/download/launcher-v0.4.0/Saltos-Recomps-Launcher-0.4.0-win.zip",
-    "sha256": "c13bab2dbce3bbc89f555435d8be8ead5602f271f01951a61dcbf590177188e2",
-    "size": 153502519
+    "sha256": "d0ebeb1e96e92fa63aa5f4001ff979c477659657438b89b2b733ff7f5889886f",
+    "size": 153502630
   }
 }
